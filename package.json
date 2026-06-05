@@ -1,0 +1,34 @@
+# SECURECODE 🔐
+
+> Zero-Knowledge · End-to-End · Self-Destruct Messaging
+
+A secure, anonymous messaging app with self-destructing messages.
+
+## Features
+- Anonymous accounts — no email, no phone required
+- 6-digit PIN authentication
+- Generate shareable message codes
+- Messages self-destruct after 30 minutes
+- Holographic cyberpunk UI
+
+## Run Locally
+
+```bash
+npm install
+npm start
+```
+
+Then open [http://localhost:3000](http://localhost:3000)
+
+## Deploy to Railway
+
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template)
+
+1. Push this repo to GitHub
+2. Go to [railway.app](https://railway.app) → **New Project** → **Deploy from GitHub repo**
+3. Select this repo — Railway auto-detects Node.js and deploys
+
+## Tech Stack
+- Node.js + Express (server)
+- Vanilla HTML/CSS/JS (frontend)
+- localStorage (client-side storage)
